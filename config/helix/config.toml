@@ -5,7 +5,7 @@ line-number = "relative"
 mouse = false
 bufferline = "multiple"
 cursorline = true
-rulers = [120]
+# rulers = [120]
 true-color = true
 
 [editor.cursor-shape]

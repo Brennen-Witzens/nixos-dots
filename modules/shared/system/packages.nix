@@ -13,37 +13,33 @@
     tmux
     starship
     jujutsu
-    vis
-    flow-control
+
 
     # Languages
-    ## Rust
+    # Rust
     rustc
     cargo
 
-    ## Python
+    # Python
     python3
 
-    ## Zig
+    # Zig
 		zig
 
-    ## Go
+    # Go
     go
 
-    ## Odin
+    # Odin
     odin
-
-    # Gleam
-    # erlang_26
-    # gleam
-    # rebar3
 
     # Lua
     lua
 
-    # TUI
+    # Text Editors
 		neovim
     helix
+    vis
+    flow-control
 
     # LSPs and Dependencies
     nil # Nix lsp

@@ -15,6 +15,7 @@
     enable = true;
     enable32Bit = true;
   };
+  hardware.bluetooth.enable = true;
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
@@ -111,5 +112,5 @@
     "nix-command"
     "flakes"
   ];
-  system.stateVersion = "25.11";
+  system.stateVersion = "26.11";
 }
